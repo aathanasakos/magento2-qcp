@@ -48,7 +48,7 @@ class InvoiceProviders implements \Magento\Framework\Option\ArrayInterface
     {
         $list = array(
             array('value' => 'payolution', 'label' => 'payolution'),
-            array('value' => 'qenta', 'label' => 'Qenta'),
+            array('value' => 'qenta', 'label' => 'hobex'),
         );
 
         return $list;

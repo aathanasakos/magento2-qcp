@@ -41,33 +41,31 @@ class Buttons extends \Magento\Config\Block\System\Config\Form\Field
 
         $url = $this->getUrl('qentacheckoutpage/test/config');
 
-        $html = $this->getLayout()->createBlock('Magento\Backend\Block\Widget\Button')
+        $html = '<div class="hobex-qcp-admin-header__links">';
+        $html .= $this->getLayout()->createBlock('Magento\Backend\Block\Widget\Button')
                      ->setType('button')
-                     ->setClass('scalable')
+                     ->setClass('scalable hobex-qcp-admin-header__link')
                      ->setLabel('Test configuration')
                      ->setOnClick("setLocation('$url')")
                      ->toHtml();
 
-        $html .= '&nbsp;';
-
         $url = $this->getUrl('qentacheckoutpage/support/contact');
         $html .= $this->getLayout()->createBlock('Magento\Backend\Block\Widget\Button')
                       ->setType('button')
-                      ->setClass('scalable')
+                      ->setClass('scalable hobex-qcp-admin-header__link')
                       ->setLabel('Contact support')
                       ->setOnClick("setLocation('$url')")
                       ->toHtml();
 
-        $html .= '&nbsp;';
-
         $url = $this->getUrl('qentacheckoutpage/fundtransfer/transfer');
         $html .= $this->getLayout()->createBlock('Magento\Backend\Block\Widget\Button')
                       ->setType('button')
-                      ->setClass('scalable')
+                      ->setClass('scalable hobex-qcp-admin-header__link')
                       ->setLabel('Fund Transfer')
                       ->setOnClick("setLocation('$url')")
                       ->toHtml();
 
+        $html .= '</div>';
 
         return $html;
     }

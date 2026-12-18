@@ -1,25 +1,25 @@
-# Qenta Checkout Page extension for Magento 2
+# hobex Checkout Page extension for Magento 2
 
-[![License](https://img.shields.io/badge/license-GPLv2-blue.svg)](https://raw.githubusercontent.com/qenta-cee/magento2-qcp/master/LICENSE)
+[![License](https://img.shields.io/badge/license-GPLv2-blue.svg)](https://raw.githubusercontent.com/hobex/magento2-qcp/master/LICENSE)
 [![PHP v8.2](https://img.shields.io/badge/php-v8.2-green.svg)](http://www.php.net)
 [![Magento v2.4.6](https://img.shields.io/badge/magento-v2.4.6-green.svg)](https://magento.com/)
 
 ----
 
-Our [Online Guides](https://guides.qenta.com/) provide further information on payment methods and additional features. Please observe our [terms of use](https://guides.qenta.com/plugins/#legalNotice) regarding plugins.
+Our [Online Guides](https://guides.hobex.at/) provide further information on payment methods and additional features. Please observe our [terms of use](https://guides.hobex.at/plugins/#legalNotice) regarding plugins.
 
 ## Try with Docker
-You can run a Magento 2 test shop with Qenta Checkout Page module installed and pre-configured for Demo Mode.
+You can run a Magento 2 test shop with hobex Checkout Page module installed and pre-configured for Demo Mode.
 - Add your [ngrok token](https://ngrok.com/) to `.env`
 - Launch `docker-compose up; docker-compose down`
 
 ## Installation Guide
-Take a look at our [installation guide](https://guides.qenta.com/plugins/magento2-installation-page/) for installing Qenta Checkout Page in your Magento 2 shop.
+Take a look at our [installation guide](https://guides.hobex.at/plugins/magento2-installation-page/) for installing hobex Checkout Page in your Magento 2 shop.
 
-## Qenta Checkout Page
-Qenta Checkout Page is designed to meet the ambitious demands of merchants offering a wide range of payment methods while at the same time fulfilling PCI DSS compliance.
+## hobex Checkout Page
+hobex Checkout Page is designed to meet the ambitious demands of merchants offering a wide range of payment methods while at the same time fulfilling PCI DSS compliance.
 
-Qenta Checkout Page offers:
+hobex Checkout Page offers:
 - National and international payment methods: credit cards, debit cards, online banking payments, mobile payment solutions and other alternative payment methods.
 - One interface for all payment methods.
 - Intuitive user interface in more than 25 languages and 120 currencies.

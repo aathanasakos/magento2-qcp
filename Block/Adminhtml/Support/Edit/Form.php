@@ -81,7 +81,7 @@ class Form extends \Magento\Backend\Block\Widget\Form\Generic implements TabInte
             'required' => true,
             'name'     => 'to',
             'options'  => array(
-                'support@qenta.com' => 'Support Team Qenta CEE, Austria'
+                'integration@hobex.at' => 'Support Team hobex, Austria'
             )
         ]);
 

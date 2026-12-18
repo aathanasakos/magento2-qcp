@@ -1,0 +1,91 @@
+/**
+ * Shop System Plugins - Terms of Use
+ *
+ * The plugins offered are provided free of charge by Qenta Payment CEE GmbH
+ * (abbreviated to Qenta CEE) and are explicitly not part of the Qenta CEE range of
+ * products and services.
+ *
+ * They have been tested and approved for full functionality in the standard configuration
+ * (status on delivery) of the corresponding shop system. They are under General Public
+ * License Version 2 (GPLv2) and can be used, developed and passed on to third parties under
+ * the same terms.
+ *
+ * However, Qenta CEE does not provide any guarantee or accept any liability for any errors
+ * occurring when used in an enhanced, customized shop system configuration.
+ *
+ * Operation in an enhanced, customized configuration is at your own risk and requires a
+ * comprehensive test phase by the user of the plugin.
+ *
+ * Customers use the plugins at their own risk. Qenta CEE does not guarantee their full
+ * functionality neither does Qenta CEE assume liability for any disadvantages related to
+ * the use of the plugins. Additionally, Qenta CEE does not guarantee the full functionality
+ * for customized shop systems or installed plugins of other vendors of plugins within the same
+ * shop system.
+ *
+ * Customers are responsible for testing the plugin's functionality before starting productive
+ * operation.
+ *
+ * By installing the plugin into the shop system the customer agrees to these terms of use.
+ * Please do not use the plugin if you do not agree to these terms of use!
+ */
+
+/*
+ * hobex Corporate Design Iframe-Breakout / Redirect Card Styles
+ * Depends on view/base/web/css/hobex-cd.css (hobex Corporate Design Stand 04/2025).
+ */
+
+body.qentacheckoutpage-checkout-back,
+body.qentacheckoutpage-checkout-failed {
+    background: var(--hobex-blue-50);
+    color: var(--hobex-gray-dark);
+    font-family: var(--hobex-font-sans);
+}
+
+.hobex-redirect-card {
+    box-sizing: border-box;
+    max-width: 480px;
+    margin: 32px auto;
+    padding: 24px;
+    background: var(--hobex-white);
+    border: 1px solid var(--hobex-blue-200);
+    border-top: 4px solid var(--hobex-red);
+    border-radius: 6px;
+    font-family: var(--hobex-font-sans);
+    color: var(--hobex-gray-dark);
+    line-height: 1.5;
+}
+
+.hobex-redirect-card__title {
+    margin: 0 0 10px;
+    color: var(--hobex-gray-dark);
+    font-family: var(--hobex-font-serif);
+    font-size: 19px;
+    font-weight: 700;
+    line-height: 1.3;
+}
+
+.hobex-redirect-card__text {
+    margin: 0 0 6px;
+    color: var(--hobex-gray-dark);
+    font-size: 15px;
+}
+
+.hobex-redirect-card__text:last-child {
+    margin-bottom: 0;
+}
+
+.hobex-redirect-card__link,
+.hobex-redirect-card__link:visited {
+    color: var(--hobex-red);
+    font-weight: 700;
+    text-decoration: underline;
+}
+
+.hobex-redirect-card__link:hover {
+    color: var(--hobex-red-700);
+}
+
+.hobex-redirect-card__link:focus-visible {
+    outline: 2px solid var(--hobex-red);
+    outline-offset: 2px;
+}

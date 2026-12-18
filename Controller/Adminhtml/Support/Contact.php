@@ -61,7 +61,7 @@ class Contact extends \Magento\Backend\App\Action
         /** @var \Magento\Backend\Model\View\Result\Page $resultPage */
         $resultPage = $this->_resultPageFactory->create();
         $resultPage->setActiveMenu('Magento_Backend::system_store');
-        $resultPage->getConfig()->getTitle()->prepend($this->_dataHelper->__('Qenta Checkout Page Support Request'));
+        $resultPage->getConfig()->getTitle()->prepend($this->_dataHelper->__('hobex Checkout Page Support Request'));
 
         return $resultPage;
     }

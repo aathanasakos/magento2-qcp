@@ -41,9 +41,10 @@ define(
         'Magento_Checkout/js/model/full-screen-loader',
         'Magento_CheckoutAgreements/js/model/agreements-assigner',
         'jquery/ui',
-        'Magento_Ui/js/modal/modal'
+        'Magento_Ui/js/modal/modal',
+        'mage/translate'
     ],
-    function ($, quote, urlBuilder, url, storage, errorProcessor, customer, fullScreenLoader,agreementsAssigner) {
+    function ($, quote, urlBuilder, url, storage, errorProcessor, customer, fullScreenLoader, agreementsAssigner, ui, modal, $t) {
         'use strict';
 
         return function (messageContainer, displaymode, iframe) {
@@ -100,7 +101,7 @@ define(
 
                         if (displaymode == 'popup') {
                             iframe.modal({
-                                title: 'Qenta Checkout Page',
+                                title: $t('hobex Checkout Page'),
                                 autoOpen: true,
                                 closed: function() {
                                     var redirectUrl = $('#' + methodeCode + '-back-url').val();

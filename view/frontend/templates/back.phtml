@@ -31,29 +31,37 @@
  */
 ?>
 
+<?php
+$redirectUrl = (string) $block->getData('redirectUrl');
+$redirectUrlJson = json_encode($redirectUrl, JSON_HEX_TAG | JSON_HEX_APOS | JSON_HEX_QUOT | JSON_HEX_AMP);
+?>
 <script>
- require([
-     "jquery",
-     "mage/mage",
-     "domReady!"
- ], function($){
+require([
+    "jquery",
+    "mage/mage",
+    "domReady!"
+], function($){
+    var redirectUrl = <?php echo $redirectUrlJson; ?>;
 
-     function iframeBreakout(redirectUrl)
-     {
-         parent.location.href = redirectUrl;
-     }
+    function iframeBreakout(url)
+    {
+        if (url) {
+            parent.location.href = url;
+        }
+    }
 
-     iframeBreakout(<?php echo json_encode($block->getData('redirectUrl')); ?>);
+    $('#hobex-iframe-breakout-link').on('click', function (e) {
+        e.preventDefault();
+        iframeBreakout(redirectUrl);
+    });
 
- });
- </script>
+    iframeBreakout(redirectUrl);
+});
+</script>
 
-<div>
-    <p><?= __('Redirect') ?></p>
-    <p><?= __('You will now be redirected') ?></p>
-    <p><?= __('If you are not redirected, please click') ?>
-        <a href="#" onclick="iframeBreakout(<?php echo json_encode($block->getData('redirectUrl')); ?>)">
-            hier.
-        </a>
+<div class="hobex-redirect-card" role="region" aria-label="<?= $block->escapeHtmlAttr(__('Redirect')) ?>">
+    <h3 class="hobex-redirect-card__title"><?= $block->escapeHtml(__('You will now be redirected.')) ?></h3>
+    <p class="hobex-redirect-card__text"><?= $block->escapeHtml(__('If you are not redirected, please click')) ?>
+        <a href="<?= $block->escapeUrl($redirectUrl) ?>" target="_parent" id="hobex-iframe-breakout-link" class="hobex-redirect-card__link"><?= $block->escapeHtml(__('here')) ?></a>.
     </p>
 </div>

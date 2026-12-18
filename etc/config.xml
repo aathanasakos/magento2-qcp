@@ -54,8 +54,8 @@
         <payment>
             <qenta_checkoutpage_select>
                 <active>0</active>
-                <title>Qenta Checkout Page Select</title>
-                <instructions>You will be redirected to Qenta Checkout Page when you place an order.</instructions>
+                <title>hobex Checkout Page Select</title>
+                <instructions>You will be redirected to hobex Checkout Page when placing an order.</instructions>
                 <displaymode>iframe</displaymode>
                 <model>Qenta\CheckoutPage\Model\Payment\Select</model>
                 <sort_order>100</sort_order>
@@ -63,8 +63,8 @@
 
             <qenta_checkoutpage_ccard>
                 <active>1</active>
-                <title>Qenta Checkout Page Credit Card</title>
-                <instructions>You will be redirected to Qenta Checkout Page when you place an order.</instructions>
+                <title>hobex Checkout Page Credit Card</title>
+                <instructions>You will be redirected to hobex Checkout Page when placing an order.</instructions>
                 <displaymode>iframe</displaymode>
                 <model>Qenta\CheckoutPage\Model\Payment\Ccard</model>
                 <sort_order>110</sort_order>
@@ -72,8 +72,8 @@
 
             <qenta_checkoutpage_afterpay>
                 <active>0</active>
-                <title>Qenta Checkout Page AfterPay</title>
-                <instructions>You will be redirected to Qenta Checkout Page when you place an order.</instructions>
+                <title>hobex Checkout Page AfterPay</title>
+                <instructions>You will be redirected to hobex Checkout Page when placing an order.</instructions>
                 <displaymode>iframe</displaymode>
                 <model>Qenta\CheckoutPage\Model\Payment\Afterpay</model>
                 <sort_order>120</sort_order>
@@ -81,8 +81,8 @@
 
             <qenta_checkoutpage_eps>
                 <active>0</active>
-                <title>Qenta Checkout Page eps-Überweisung</title>
-                <instructions>You will be redirected to Qenta Checkout Page when you place an order.</instructions>
+                <title>hobex Checkout Page eps-Überweisung</title>
+                <instructions>You will be redirected to hobex Checkout Page when placing an order.</instructions>
                 <displaymode>iframe</displaymode>
                 <model>Qenta\CheckoutPage\Model\Payment\Eps</model>
                 <sort_order>150</sort_order>
@@ -90,8 +90,8 @@
 
             <qenta_checkoutpage_p24>
                 <active>0</active>
-                <title>Qenta Checkout Page Przelewy24</title>
-                <instructions>You will be redirected to Qenta Checkout Page when you place an order.</instructions>
+                <title>hobex Checkout Page Przelewy24</title>
+                <instructions>You will be redirected to hobex Checkout Page when placing an order.</instructions>
                 <displaymode>iframe</displaymode>
                 <model>Qenta\CheckoutPage\Model\Payment\P24</model>
                 <sort_order>190</sort_order>
@@ -99,8 +99,8 @@
 
             <qenta_checkoutpage_salamantex>
                 <active>0</active>
-                <title>Qenta Checkout Page Salamantex (Crypto)</title>
-                <instructions>You will be redirected to Qenta Checkout Page when you place an order.</instructions>
+                <title>hobex Checkout Page Salamantex (Crypto)</title>
+                <instructions>You will be redirected to hobex Checkout Page when placing an order.</instructions>
                 <displaymode>iframe</displaymode>
                 <model>Qenta\CheckoutPage\Model\Payment\Salamantex</model>
                 <sort_order>130</sort_order>
@@ -108,8 +108,8 @@
 
             <qenta_checkoutpage_sofortbanking>
                 <active>1</active>
-                <title>Qenta Checkout Page Online bank transfer.</title>
-                <instructions>You will be redirected to Qenta Checkout Page when you place an order.</instructions>
+                <title>hobex Checkout Page Online bank transfer.</title>
+                <instructions>You will be redirected to hobex Checkout Page when placing an order.</instructions>
                 <displaymode>iframe</displaymode>
                 <model>Qenta\CheckoutPage\Model\Payment\Sofortbanking</model>
                 <sort_order>210</sort_order>
@@ -117,8 +117,8 @@
 
             <qenta_checkoutpage_invoice>
                 <active>1</active>
-                <title>Qenta Checkout Page Invoice</title>
-                <instructions>You will be redirected to Qenta Checkout Page when you place an order.</instructions>
+                <title>hobex Checkout Page Invoice</title>
+                <instructions>You will be redirected to hobex Checkout Page when placing an order.</instructions>
                 <payolution_terms>1</payolution_terms>
                 <displaymode>iframe</displaymode>
                 <currency>EUR</currency>
@@ -135,8 +135,8 @@
 
             <qenta_checkoutpage_paypal>
                 <active>1</active>
-                <title>Qenta Checkout Page PayPal</title>
-                <instructions>You will be redirected to Qenta Checkout Page when you place an order.</instructions>
+                <title>hobex Checkout Page PayPal</title>
+                <instructions>You will be redirected to hobex Checkout Page when placing an order.</instructions>
                 <displaymode>iframe</displaymode>
                 <model>Qenta\CheckoutPage\Model\Payment\Paypal</model>
                 <sort_order>300</sort_order>
@@ -145,8 +145,8 @@
 
             <qenta_checkoutpage_paysafecard>
                 <active>0</active>
-                <title>Qenta Checkout Page paysafecard</title>
-                <instructions>You will be redirected to Qenta Checkout Page when you place an order.</instructions>
+                <title>hobex Checkout Page paysafecard</title>
+                <instructions>You will be redirected to hobex Checkout Page when placing an order.</instructions>
                 <displaymode>iframe</displaymode>
                 <model>Qenta\CheckoutPage\Model\Payment\Paysafecard</model>
                 <sort_order>310</sort_order>
@@ -154,8 +154,8 @@
 
             <qenta_checkoutpage_sepa>
                 <active>1</active>
-                <title>Qenta Checkout Page SEPA Direct Debit</title>
-                <instructions>You will be redirected to Qenta Checkout Page when you place an order.</instructions>
+                <title>hobex Checkout Page SEPA Direct Debit</title>
+                <instructions>You will be redirected to hobex Checkout Page when placing an order.</instructions>
                 <displaymode>iframe</displaymode>
                 <model>Qenta\CheckoutPage\Model\Payment\Sepa</model>
                 <sort_order>340</sort_order>

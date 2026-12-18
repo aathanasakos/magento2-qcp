@@ -34,6 +34,8 @@
 
 <page xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" layout="admin-2columns-left" xsi:noNamespaceSchemaLocation="urn:magento:framework:View/Layout/etc/page_configuration.xsd">
     <head>
+        <css src="Qenta_CheckoutPage::css/hobex-cd.css"/>
+        <css src="Qenta_CheckoutPage::styles.css"/>
         <link src="Qenta_CheckoutPage::js/fundtransfer-loader.js"/>
     </head>
     <body>
