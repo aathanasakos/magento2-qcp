@@ -49,14 +49,6 @@ class Buttons extends \Magento\Config\Block\System\Config\Form\Field
                      ->setOnClick("setLocation('$url')")
                      ->toHtml();
 
-        $url = $this->getUrl('qentacheckoutpage/support/contact');
-        $html .= $this->getLayout()->createBlock('Magento\Backend\Block\Widget\Button')
-                      ->setType('button')
-                      ->setClass('scalable hobex-qcp-admin-header__link')
-                      ->setLabel('Contact support')
-                      ->setOnClick("setLocation('$url')")
-                      ->toHtml();
-
         $html .= '</div>';
 
         return $html;

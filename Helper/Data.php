@@ -153,31 +153,6 @@ class Data extends \Magento\Framework\App\Helper\AbstractHelper
     }
 
     /**
-     * returns config preformated as string, used in support email
-     * without security sensitive data
-     *
-     * @return string
-     */
-    public function getConfigString()
-    {
-        $ret     = '';
-        $exclude = array('secret', 'backendpw');
-        foreach ($this->getConfigData() as $group => $fields) {
-            foreach ($fields as $field => $value) {
-                if (in_array($field, $exclude)) {
-                    continue;
-                }
-                if (strlen($ret ?? '')) {
-                    $ret .= "\n";
-                }
-                $ret .= sprintf("%s: %s", $field, $value);
-            }
-        }
-
-        return $ret;
-    }
-
-    /**
      * check if toolkit is available for backend operations
      *
      * @return bool
