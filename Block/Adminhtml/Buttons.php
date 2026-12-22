@@ -57,14 +57,6 @@ class Buttons extends \Magento\Config\Block\System\Config\Form\Field
                       ->setOnClick("setLocation('$url')")
                       ->toHtml();
 
-        $url = $this->getUrl('qentacheckoutpage/fundtransfer/transfer');
-        $html .= $this->getLayout()->createBlock('Magento\Backend\Block\Widget\Button')
-                      ->setType('button')
-                      ->setClass('scalable hobex-qcp-admin-header__link')
-                      ->setLabel('Fund Transfer')
-                      ->setOnClick("setLocation('$url')")
-                      ->toHtml();
-
         $html .= '</div>';
 
         return $html;
